@@ -1,3 +1,5 @@
+> **DEPRECATED:** This repository is no longer maintained and has been archived.
+
 # Wedding App
 
 📺 This nodeJS application allows guests to publish photos on a screen from their mobile phone during a ceremony such as a wedding (also works for other events).
